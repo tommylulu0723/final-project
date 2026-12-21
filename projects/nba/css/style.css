@@ -1,0 +1,272 @@
+
+@font-face {
+  font-family: "Inter";
+  src: url("../fonts/inter-regular.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("../fonts/inter-extrabold.woff") format("woff");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background-color: #f6efe4;
+  color: #1b1f24;
+  font-family: "Inter", Arial, Helvetica, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.65;
+}
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+h1, h2, h3 {
+  font-weight: 800;
+  line-height: 1.2;
+  color: #0f1c2e;
+}
+h2 {
+  font-size: 1.6rem;
+  margin: 1.5rem 0 0.5rem;
+}
+h3 {
+  font-size: 1.1rem;
+  margin: 0 0 0.5rem;
+}
+a {
+  color: #b5480b;
+}
+a:hover {
+  color: #0f1c2e;
+}
+a:focus-visible {
+  outline: 3px solid #f26a1b;
+  outline-offset: 2px;
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -3rem;
+  background: #0f1c2e;
+  color: #fff;
+  padding: 0.5rem 1rem;
+  z-index: 10;
+}
+.skip-link:focus {
+  top: 1rem;
+}
+
+.page {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-areas:
+    "header"
+    "nav"
+    "main"
+    "aside"
+    "footer";
+  width: 92%;
+  margin: 0 auto;
+}
+
+.site-header { grid-area: header; }
+.site-nav    { grid-area: nav; }
+main         { grid-area: main; }
+aside        { grid-area: aside; }
+.site-footer { grid-area: footer; }
+
+.site-header {
+  padding: 2rem 0 1rem;
+}
+.site-header .kicker {
+  margin: 0;
+  color: #b5480b;
+  font-weight: 800;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+}
+.site-header h1 {
+  margin: 0.25rem 0 0;
+  font-size: clamp(2rem, 5vw, 3.2rem);
+}
+
+.site-nav ul {
+  flex-direction: column;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  list-style-type: none;
+  margin: 0 0 1.5rem;
+  padding: 0.5rem;
+  background-color: #0f1c2e;
+  border-radius: 12px;
+}
+.site-nav a {
+  display: block;
+  padding: 0.5rem 1.1rem;
+  border-radius: 8px;
+  color: #f6efe4;
+  font-weight: 800;
+  text-decoration: none;
+}
+.site-nav a:hover {
+  background-color: #1b2d45;
+  color: #ffb347;
+}
+.site-nav a[aria-current="page"] {
+  background-color: #f26a1b;
+  color: #0f1c2e;
+}
+
+main section + section {
+  border-top: 2px solid #e2d6c4;
+  margin-top: 1.5rem;
+}
+.hero {
+  margin: 0 0 1rem;
+}
+.hero img {
+  border-radius: 16px;
+}
+figure {
+  margin: 0;
+}
+figcaption {
+  font-size: 0.9rem;
+  color: #4a5563;
+  margin-top: 0.4rem;
+}
+
+.figure-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+  margin: 1.25rem 0 2rem;
+}
+.figure-row figure {
+  min-width: 0;
+}
+.figure-row img {
+  width: 100%;
+  border-radius: 12px;
+  border: 2px solid #0f1c2e;
+}
+
+blockquote {
+  margin: 1.5rem 0;
+  padding: 1rem 1.25rem;
+  border-left: 6px solid #f26a1b;
+  background-color: #fff8ee;
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: #0f1c2e;
+}
+
+aside {
+  padding-top: 0.5rem;
+}
+.card {
+  background-color: #0f1c2e;
+  color: #f6efe4;
+  border-radius: 14px;
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 1.5rem;
+}
+.card h2,
+.card h3 {
+  color: #ffb347;
+  margin-top: 0;
+  font-size: 1.15rem;
+}
+.card dl {
+  margin: 0;
+}
+.card dt {
+  font-weight: 800;
+  color: #ffffff;
+  margin-top: 0.75rem;
+}
+.card dd {
+  margin: 0.15rem 0 0;
+  color: #d5dde6;
+  font-size: 0.95rem;
+}
+.card ul {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+.card a {
+  color: #ffb347;
+}
+
+.site-footer {
+  margin-top: 2.5rem;
+  padding: 1.25rem 0 2rem;
+  border-top: 2px solid #0f1c2e;
+  font-size: 0.9rem;
+  color: #4a5563;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+@media (min-width: 48rem) {
+  .page {
+    width: 88%;
+    column-gap: 4%;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    grid-template-areas:
+      "header header"
+      "nav    nav"
+      "main   aside"
+      "footer footer";
+  }
+
+  .site-nav ul {
+    flex-direction: row;
+  }
+
+  .figure-row {
+    display: flex;
+  }
+
+  .figure-row figure {
+    flex: 1 1 0;
+  }
+}
+
+.todo {
+  border: 2px dashed #c0392b;
+  background-color: #fff3f0;
+  padding: 0.5rem 0.75rem;
+  color: #8e2a1f;
+}
+
+main button {
+  font: inherit;
+  color: #0f1c2e;
+  background-color: #fff8ee;
+  border: 1px solid #0f1c2e;
+  border-radius: 6px;
+  margin: 0 0.4rem 0.5rem 0;
+  padding: 0.4rem 0.75rem;
+  cursor: pointer;
+}
+
+.point-highlight {
+  background-color: #ffd58a;
+  color: #0f1c2e;
+}

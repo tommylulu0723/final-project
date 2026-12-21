@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Capped Out</title>
+  <meta name="description" content="How the NBA salary cap shapes the way teams are built.">
+  <link rel="stylesheet" type="text/css" href="css/style.css">
+  <script src="interaction.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="page">
+    <header class="site-header">
+      <p class="kicker">Capped Out · The NBA Salary Cap</p>
+      <h1>How the Salary Cap Shapes an NBA Team</h1>
+    </header>
+
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="rules.html">How the Cap Works</a></li>
+        <li><a href="team-building.html">Building a Team</a></li>
+      </ul>
+    </nav>
+
+    <main id="main">
+      <figure class="hero">
+      <img
+        src="images/hero-arena.png"
+        srcset="images/hero-arena.png 1x, images/hero-arena@2x.png 2x"
+        width="800"
+        height="400"
+        alt="Basketball court at Madison Square Garden">
+      </figure>
+
+      <section>
+        <h2>Why Money Rules the Court</h2>
+        <p>I am interested in the NBA salary cap because it helps explain decisions that can seem confusing from a fan’s point of view. A team might let a useful player leave, trade a popular veteran, or keep a young player instead of signing a bigger name. Looking at contracts makes these moves easier to understand. The business side of basketball is connected to what happens on the court, even when fans mainly notice the final score.</p>
+        <p>My main argument is that a strong team needs both talent and a plan for paying for that talent. Spending more does not automatically create a balanced roster. A front office still has to think about shooting, defense, injuries, and the players coming off the bench. I see the cap as a planning problem: <span id="key-point">a decision that improves the team today might make it harder to improve next year.</span> Building a contender means weighing both possibilities.</p>
+        <button type="button" id="fact-button" class="interactive-btn" aria-controls="cap-message">Show a cap fact</button>
+        <button type="button" id="style-button" class="interactive-btn" aria-controls="key-point" aria-pressed="false">Highlight key point</button>
+        <p id="cap-message" aria-live="polite"></p>
+      </section>
+
+      <div class="figure-row">
+        <figure>
+          <img
+            src="images/cap-levels.png"
+            srcset="images/cap-levels.png 1x, images/cap-levels@2x.png 2x"
+            width="360"
+            height="240"
+            alt="Graphic showing the NBA salary cap, luxury tax, and two aprons">
+          <figcaption>The higher a team’s payroll, the more rules and penalties apply.</figcaption>
+        </figure>
+        <figure>
+          <img
+            src="images/contract.png"
+            srcset="images/contract.png 1x, images/contract@2x.png 2x"
+            width="360"
+            height="240"
+            alt="Miami Heat guard Matt Williams signing his contract">
+          <figcaption>Every contract a team signs has to fit inside the system.</figcaption>
+        </figure>
+      </div>
+
+      <section>
+        <h2>What This Site Covers</h2>
+        <p>The <a href="rules.html">How the Cap Works</a> page explains the main rules. The <a href="team-building.html">Building a Team</a> page looks at how front offices use the draft, trades, and contracts to work within them.</p>
+      </section>
+      <section><h2>Sources and Further Reading</h2><p><a href="https://www.nbpa.com/cba">NBPA: the Collective Bargaining Agreement</a>. This site gives a general overview rather than season-specific salary figures.</p></section>
+    </main>
+
+    <aside aria-label="Quick facts">
+      <section class="card">
+        <h2>Quick Facts</h2>
+        <ul>
+          <li>The modern NBA salary cap was introduced for the 1984–85 season.</li>
+          <li>It is a “soft cap”: teams can go over it by using exceptions in the rules.</li>
+          <li>The cap is set for each season under a formula tied to league revenue.</li>
+          <li>The rules come from the Collective Bargaining Agreement (CBA) between the league and the players’ union.</li>
+        </ul>
+      </section>
+      <section class="card">
+        <h2>Why It Matters</h2>
+        <p>For sports managers, the salary cap is a budget, a rulebook, and a strategy puzzle at the same time.</p>
+      </section>
+    </aside>
+
+    <footer class="site-footer">
+      <p>Capped Out · A website by Pengxiang Lu (Tommy)</p>
+      <p>Intro to Web Design · Fall 2026</p>
+    </footer>
+  </div>
+</body>
+</html>

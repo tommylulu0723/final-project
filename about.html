@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me | Pengxiang Lu</title>
+    <link rel="stylesheet" href="styles.css">
+      </head>
+  <body>
+    <div id="container">
+      <header>
+        <p>Personal Portfolio</p>
+        <h1><a href="index.html">Pengxiang Lu</a></h1>
+      </header>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="about.html" class="selected" aria-current="page">About Me</a>
+        <button id="color-mode-button" type="button">Dark Mode</button>
+      </nav>
+      <main id="main">
+        <section class="two-columns intro">
+          <img src="images/portrait.jpg" srcset="images/portrait-2x.jpg 2x" width="480" height="720" alt="Pengxiang Lu standing in front of city buildings">
+          <article>
+            <h2>About Me</h2>
+            <p class="subtitle">From Shanghai to NYU</p>
+            <p>My name is Pengxiang Lu, and you can call me Tommy. <a href="#introduction">Listen to my introduction.</a> I'm a first-year student at New York University. I grew up in Shanghai, China.</p>
+            <p>Studying in New York gives me a chance to meet people from different backgrounds and learn more about the sports industry.</p>
+          </article>
+        </section>
+        <section class="two-columns project-row">
+          <img src="images/nba.jpg" srcset="images/nba-2x.jpg 2x" width="560" height="315" alt="Basketball arena image from my NBA website">
+          <article>
+            <h2>Interests and Goals</h2>
+            <p>Basketball has always been one of my favorite sports. I enjoy playing it and following the NBA, especially the Golden State Warriors.</p>
+            <p>I'm interested in the business side of sports, including how teams make decisions and how sports organizations connect with fans. I hope to keep learning about sports management, research, and web design.</p>
+          </article>
+        </section>
+        <section id="introduction" class="two-columns audio-section">
+          <article>
+            <h2>My Audio Introduction</h2>
+            <p>Listen to a short introduction in my own voice.</p>
+            <audio controls preload="metadata">
+              <source src="media/introduction.mp3" type="audio/mpeg">
+              Your browser does not support the audio element.
+            </audio>
+          </article>
+          <article>
+            <h3>Introduction Text</h3>
+            <p>Hi, my name is Pengxiang Lu, and you can call me Tommy. I'm from Shanghai, China, and I'm currently studying at NYU. Basketball has always been one of my favorite sports, and I'm interested in learning more about the business side of sports. Through my classes, I have explored sports management, research, and web design. I hope to keep developing these skills in the future. Thank you for visiting my portfolio.</p>
+          </article>
+        </section>
+      </main>
+      <footer>
+        <p>2026 Pengxiang Lu (Tommy)</p>
+        <p><a href="about.html">About Me</a></p>
+      </footer>
+    </div>
+    <script src="interaction.js"></script>
+  </body>
+</html>

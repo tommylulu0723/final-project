@@ -1,0 +1,273 @@
+@font-face {
+  font-family: Inter;
+  src: url("fonts/inter-regular.woff");
+}
+
+@font-face {
+  font-family: Inter;
+  src: url("fonts/inter-extrabold.woff");
+  font-weight: bold;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+  background-color: #f7f6f3;
+  color: #222222;
+}
+
+#container {
+  max-width: 60em;
+  margin: auto;
+  padding: 0 1.25em;
+}
+
+header {
+  padding: 2em 0 0.9em;
+  text-align: center;
+}
+
+header p {
+  margin: 0;
+}
+
+header p, .category {
+  color: #555555;
+  font-size: 0.9em;
+}
+
+h1 {
+  margin: 0;
+  font-size: 2.2em;
+  line-height: 1.2;
+}
+
+h2 {
+  font-size: 1.65em;
+  line-height: 1.3;
+  margin: 0 0 0.5em;
+}
+
+h3 {
+  font-size: 1.2em;
+  line-height: 1.4;
+  margin: 0.7em 0 0.3em;
+}
+
+p {
+  margin: 0.6em 0 1em;
+}
+
+nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3em;
+  padding: 0.75em 0;
+  border-top: 1px solid #c9c7c2;
+  border-bottom: 1px solid #c9c7c2;
+}
+
+a:link, a:visited {
+  color: #254d70;
+}
+
+a:hover {
+  color: #152d42;
+}
+
+a:active {
+  color: #8a4328;
+}
+
+header a:link, header a:visited, nav a:link, nav a:visited {
+  text-decoration: none;
+  color: inherit;
+}
+
+nav a {
+  padding: 0.4em 0.75em;
+}
+
+nav a:hover, nav .selected {
+  background-color: #e6e9eb;
+}
+
+button, .action:link, .action:visited {
+  font: inherit;
+  background-color: #294d68;
+  color: white;
+  border: 1px solid #294d68;
+  padding: 0.45em 0.85em;
+  text-decoration: none;
+  cursor: pointer;
+  display: inline-block;
+  border-radius: 3px;
+}
+
+button:hover, .action:hover {
+  background-color: #173449;
+}
+
+button:active, .action:active {
+  background-color: #122736;
+}
+
+a:focus, button:focus {
+  outline: 2px solid #b96d26;
+  outline-offset: 3px;
+}
+
+main {
+  padding: 1.5em 0;
+}
+
+section {
+  margin-bottom: 2em;
+}
+
+.two-columns {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5em;
+}
+
+img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.intro {
+  align-items: center;
+}
+
+.intro img {
+  max-width: 23em;
+  margin: auto;
+}
+
+.intro h2 {
+  font-size: 2em;
+}
+
+.subtitle {
+  color: #3e5d71;
+  font-weight: bold;
+}
+
+.project {
+  border-top: 1px solid #c9c7c2;
+  padding: 1em 0;
+}
+
+.project img {
+  margin-bottom: 1em;
+}
+
+.about-card {
+  padding: 1.2em;
+  background-color: #e9ecee;
+  align-self: center;
+}
+
+.page-intro {
+  border-bottom: 1px solid #c9c7c2;
+  padding-bottom: 1em;
+}
+
+.project-row {
+  border-bottom: 1px solid #c9c7c2;
+  padding-bottom: 1.5em;
+  align-items: start;
+}
+
+.project-row h3 {
+  margin-top: 0;
+  font-size: 1.4em;
+}
+
+.audio-section {
+  background-color: #e9ecee;
+  padding: 1em;
+}
+
+audio {
+  display: block;
+  width: 100%;
+}
+
+footer {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid #c9c7c2;
+  padding: 1em 0;
+  font-size: 0.9em;
+}
+
+footer p {
+  margin: 0.3em 0;
+}
+
+/* Dark mode: the class is changed when the button is clicked. */
+.dark-mode {
+  background-color: #19232b;
+  color: #f3f2ee;
+}
+
+.dark-mode a:link, .dark-mode a:visited {
+  color: #b7d9f0;
+}
+
+.dark-mode header a, .dark-mode nav a {
+  color: #f3f2ee;
+}
+
+.dark-mode nav .selected, .dark-mode nav a:hover,
+.dark-mode .about-card, .dark-mode .audio-section {
+  background-color: #2b3b46;
+}
+
+.dark-mode header p, .dark-mode .category,
+.dark-mode .subtitle {
+  color: #c6d0d8;
+}
+
+.dark-mode button, .dark-mode .action:link, .dark-mode .action:visited {
+  color: white;
+  background-color: #3e617c;
+}
+
+.dark-mode button:hover, .dark-mode .action:hover {
+  background-color: #29465d;
+}
+
+@media (min-width: 45em) {
+  nav {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  #color-mode-button {
+    margin-left: auto;
+  }
+
+  .two-columns {
+    grid-template-columns: 1fr 1fr;
+    gap: 2em;
+  }
+
+  header {
+    padding-top: 2.5em;
+  }
+
+  main {
+    padding-top: 2em;
+  }
+
+  footer {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}

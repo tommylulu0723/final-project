@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Pengxiang Lu</title>
+    <link rel="stylesheet" href="styles.css">
+      </head>
+  <body>
+    <div id="container">
+      <header>
+        <p>Personal Portfolio</p>
+        <h1><a href="index.html">Pengxiang Lu</a></h1>
+      </header>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="projects.html" class="selected" aria-current="page">Projects</a>
+        <a href="about.html">About Me</a>
+        <button id="color-mode-button" type="button">Dark Mode</button>
+      </nav>
+      <main id="main">
+        <section class="page-intro">
+          <h2>My Projects</h2>
+          <p>Here are three projects from my first semester at NYU.</p>
+          <p><a href="#nba">NBA Salary Cap</a> · <a href="#family">Family Research</a> · <a href="#athletes">Sports Research</a></p>
+        </section>
+        <section id="nba" class="two-columns project-row">
+          <img src="images/nba.jpg" srcset="images/nba-2x.jpg 2x" width="560" height="315" alt="Basketball arena image from my NBA salary cap website">
+          <article>
+            <p class="category">Introduction to Web Design</p>
+            <h3>NBA Salary Cap</h3>
+            <p>I explored how the NBA salary cap affects team-building decisions. I built a responsive website that explains contracts, trades, and the challenges of managing a team's budget.</p>
+            <button class="more-button" type="button" aria-controls="nba-details" aria-expanded="false">Show More</button>
+            <p id="nba-details" hidden>I learned how to organize research into multiple web pages and use HTML, CSS, and JavaScript to create an interactive website.</p>
+            <p><a href="projects/nba/index.html">Visit my NBA website</a></p>
+          </article>
+        </section>
+        <section id="family" class="two-columns project-row">
+          <img src="images/family.jpg" srcset="images/family-2x.jpg 2x" width="560" height="315" alt="Black-and-white street photograph from my family presentation">
+          <article>
+            <p class="category">Writing for Exploration</p>
+            <h3>From Taizhou to Shanghai</h3>
+            <p>This project explores my parents' journey from Taizhou to Shanghai and their experience starting a business. It reflects on how changes within a family can influence identity, relationships, and personal growth.</p>
+            <button class="more-button" type="button" aria-controls="family-details" aria-expanded="false">Show More</button>
+            <p id="family-details" hidden>I used to wonder why my dad left a stable bank job in 2000. He and my mom borrowed money to open a small hardware store in Shanghai, and he delivered orders on a three-wheeled cart. When I interviewed my parents, one story stood out. After my dad had an accident in 2003, my uncle ran the store while my mom took care of him. I had always given my dad most of the credit. Now I understand how much my mom and uncle did to keep the business going.</p>
+          </article>
+        </section>
+        <section id="athletes" class="two-columns project-row">
+          <img src="images/athletes.jpg" srcset="images/athletes-2x.jpg 2x" width="560" height="315" alt="Safeguarding Athletes and Online Abuse group presentation title slide">
+          <article>
+            <p class="category">Advanced Seminar in Sports Management</p>
+            <h3>Online Abuse in Sports</h3>
+            <p>Our group examined how online abuse can affect athletes' mental health and performance. We also considered how different people and organizations can help protect athletes.</p>
+            <button class="more-button" type="button" aria-controls="athletes-details" aria-expanded="false">Show More</button>
+            <p id="athletes-details" hidden>My part focused on how negative online comments can affect an athlete's confidence, concentration, and well-being. Working with my group helped me understand why athletes need reliable support.</p>
+            <p><a href="projects/safeguarding-athletes.pdf">View group presentation (PDF)</a></p>
+          </article>
+        </section>
+      </main>
+      <footer>
+        <p>2026 Pengxiang Lu (Tommy)</p>
+        <p><a href="about.html">About Me</a></p>
+      </footer>
+    </div>
+    <script src="interaction.js"></script>
+  </body>
+</html>
